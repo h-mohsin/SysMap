@@ -1,0 +1,34 @@
+{
+    "name": "sysmap",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "sysmap": "./dist/cli.js"
+    },
+    "scripts": {
+        "dev": "tsx src/cli.ts",
+        "build": "tsc"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/h-mohsin/SysMap.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/h-mohsin/SysMap/issues"
+    },
+    "homepage": "https://github.com/h-mohsin/SysMap#readme",
+    "dependencies": {
+        "commander": "^15.1.0",
+        "yaml": "^2.9.1"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "tsx": "^4.23.16",
+        "typescript": "^7.1.2"
+    }
+}
